@@ -1,0 +1,55 @@
+import { Course } from '@/types/course';
+
+export const mockCourses: Course[] = [
+  {
+    id: '1',
+    name: 'Inglés Básico - Mañana',
+    type: 'group',
+    teacherId: '1',
+    schedule: {
+      days: ['Lunes', 'Miércoles'],
+      startTime: '09:00',
+      endTime: '10:30',
+    },
+    room: 'Sala 101',
+    maxStudents: 15,
+    price: 45000,
+    status: 'active',
+    createdAt: '2024-01-15T10:00:00Z',
+    updatedAt: '2024-01-15T10:00:00Z',
+  },
+  {
+    id: '2',
+    name: 'Inglés Intermedio - Tarde',
+    type: 'group',
+    teacherId: '3',
+    schedule: {
+      days: ['Martes', 'Jueves'],
+      startTime: '15:00',
+      endTime: '16:30',
+    },
+    room: 'Sala 102',
+    maxStudents: 20,
+    price: 50000,
+    status: 'active',
+    createdAt: '2024-01-15T11:00:00Z',
+    updatedAt: '2024-01-15T11:00:00Z',
+  },
+  {
+    id: '3',
+    name: 'Preparación TOEFL',
+    type: 'group',
+    teacherId: '2',
+    schedule: {
+      days: ['Sábado'],
+      startTime: '09:00',
+      endTime: '13:00',
+    },
+    room: 'Sala 201',
+    maxStudents: 10,
+    price: 75000,
+    status: 'active',
+    createdAt: '2024-01-15T12:00:00Z',
+    updatedAt: '2024-01-15T12:00:00Z',
+  },
+];

@@ -1,0 +1,16 @@
+/* Font imports */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+/* Font variables */
+:root {
+  --font-primary: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Corporate colors */
+:root {
+  --color-primary: #F00A28;
+  --color-primary-dark: #D20505;
+  --color-navy: #0B132D;
+  --color-gray: #8D99AE;
+  --color-light: #EDF2F4;
+}

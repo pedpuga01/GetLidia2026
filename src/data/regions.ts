@@ -1,0 +1,18 @@
+export const regions = [
+  { id: 1, name: 'Arica y Parinacota' },
+  { id: 2, name: 'Tarapacá' },
+  { id: 3, name: 'Antofagasta' },
+  { id: 4, name: 'Atacama' },
+  { id: 5, name: 'Coquimbo' },
+  { id: 6, name: 'Valparaíso' },
+  { id: 7, name: "O'Higgins" },
+  { id: 8, name: 'Maule' },
+  { id: 9, name: 'Ñuble' },
+  { id: 10, name: 'Biobío' },
+  { id: 11, name: 'La Araucanía' },
+  { id: 12, name: 'Los Ríos' },
+  { id: 13, name: 'Metropolitana' },
+  { id: 14, name: 'Los Lagos' },
+  { id: 15, name: 'Aysén' },
+  { id: 16, name: 'Magallanes' },
+];
